@@ -1,0 +1,15 @@
+# Minikube binary
+minikube-linux-amd64
+k8s/minikube-linux-amd64
+
+# Runner files
+actions-runner/
+
+# TLS private files
+*.key
+*.crt
+tls/
+
+# Environment and logs
+.env
+*.log
