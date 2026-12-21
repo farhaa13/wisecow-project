@@ -44,3 +44,6 @@ main() {
 }
 
 main
+
+
+# Testing automatic CI/CD pipeline
